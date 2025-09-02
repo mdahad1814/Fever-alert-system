@@ -1,0 +1,31 @@
+Fever Alert System  
+Developed by Ahad
+
+This project is a microcontroller-based fever detection and alert system, designed and simulated using Tinkercad. It is intended for practical use in patient education, clinical training, and workflow demonstration. The system emphasizes clarity, responsiveness, and tone-shifted communication for different audiences.
+
+Overview
+
+- Monitors body temperature using a sensor
+- Activates LED and buzzer alerts when fever threshold is exceeded
+- Delivers distinct messages tailored for patients and clinical staff
+- Includes documentation for messaging logic and system design
+
+Purpose
+
+In healthcare settings, timely and clear communication is essential. This system supports both technical accuracy and emotional clarity, helping users respond effectively to fever events. It is designed for students, educators, and frontline professionals who value precision and empathy.
+
+Usage Instructions
+
+1. Open the Arduino sketch file located in the "Assets" folder
+2. Assemble the circuit as shown in the schematic image
+3. Simulate the system in Tinkercad or deploy it on physical hardware
+
+Folder Structure
+
+- code/ — Contains the Arduino sketch for fever detection and alert logic  and code
+- assets/ — Screenshots and visuals from the Tinkercad simulation  
+- schematic.png — Circuit diagram for hardware setup  
+- README.md — Project overview and instructions  
+
+
+Ahad is a clinical educator and robotics enthusiast focused on building tools that combine technical clarity with meaningful communication. This project reflects a commitment to thoughtful design, educational impact, and real-world usability.
